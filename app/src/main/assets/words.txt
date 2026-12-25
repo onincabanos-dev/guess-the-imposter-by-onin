@@ -1,0 +1,20 @@
+ANIME SERIES:Naruto,Bleach,One Piece;Death Note,Code Geass,Monster;Haikyu!!,Kuroko's Basketball,Blue Lock;Demon Slayer,Jujutsu Kaisen,Chainsaw Man;Sword Art Online,Log Horizon,No Game No Life
+ANIME CHARACTERS:Naruto Uzumaki,Sasuke Uchiha,Kakashi Hatake;Goku,Vegeta,Gohan;Monkey D. Luffy,Roronoa Zoro,Sanji;Tanjiro Kamado,Nezuko Kamado,Zenitsu Agatsuma;Eren Yeager,Mikasa Ackerman,Levi Ackerman
+ROBLOX GAMES:Adopt Me!,Pet Simulator 99,Bee Swarm Simulator;Doors,Piggy,The Mimic;Brookhaven,Bloxburg,Livetopia;Arsenal,BedWars,Rivals;Blox Fruits,King Legacy,Grand Piece Online
+GAMES (PLAY STORE):Clash of Clans,Clash Royale,Boom Beach;Subway Surfers,Temple Run,Sonic Dash;Candy Crush Saga,Toon Blast,Gardenscapes;Mobile Legends,Honor of Kings,League of Legends: Wild Rift;PUBG Mobile,Free Fire,Call of Duty: Mobile
+CARTOON CHARACTERS:SpongeBob,Patrick Star,Squidward;Tom,Jerry,Sylvester;Bugs Bunny,Daffy Duck,Porky Pig;Homer Simpson,Peter Griffin,Fred Flintstone;Finn the Human,Jake the Dog,Gumball Watterson
+SUPERHEROES (MCU + DC MIXED):Batman,Iron Man,Green Arrow;Superman,Captain Marvel,Shazam;Spider-Man,Nightwing,Daredevil;Thor,Wonder Woman,Aquaman;The Flash,Quicksilver,Black Panther
+NBA PLAYERS:LeBron James,Stephen Curry,Kevin Durant;Michael Jordan,Kobe Bryant,Dwyane Wade;Shaquille O'Neal,Tim Duncan,Hakeem Olajuwon;Nikola Jokic,Joel Embiid,Giannis Antetokounmpo;Luka Doncic,Jayson Tatum,Anthony Edwards
+NBA TEAMS:Los Angeles Lakers,Los Angeles Clippers,Golden State Warriors;Boston Celtics,New York Knicks,Philadelphia 76ers;Chicago Bulls,Detroit Pistons,Cleveland Cavaliers;Miami Heat,Orlando Magic,Atlanta Hawks;Dallas Mavericks,Houston Rockets,San Antonio Spurs
+FAMOUS YOUTUBERS:MrBeast,Mark Rober,Airrack;PewDiePie,Markiplier,Jacksepticeye;Dream,Technoblade,GeorgeNotFound;Ryan Trahan,Casey Neistat,Emma Chamberlain;KSI,Logan Paul,Sidemen
+MOVIES:Titanic,The Notebook,La La Land;Toy Story,Finding Nemo,Monsters Inc.;Jurassic Park,Jaws,King Kong;The Conjuring,Insidious,Annabelle;Star Wars,Dune,Interstellar
+DISNEY CHARACTERS:Mickey Mouse,Donald Duck,Goofy;Elsa,Anna,Olaf;Simba,Mufasa,Scar;Ariel,Moana,Rapunzel;Aladdin,Jasmine,Genie
+VIDEO GAME CHARACTERS:Mario,Luigi,Wario;Sonic,Tails,Knuckles;Link,Zelda,Ganondorf;Kratos,Master Chief,Doom Slayer;Pikachu,Kirby,Yoshi
+FAMOUS BRANDS:Nike,Adidas,Puma;Apple,Samsung,Sony;Coca-Cola,Pepsi,Sprite;Toyota,Honda,Nissan;Gucci,Prada,Louis Vuitton
+COUNTRIES:Japan,South Korea,China;Philippines,Indonesia,Malaysia;France,Italy,Spain;Brazil,Argentina,Colombia;Egypt,Morocco,Kenya
+FOOD:Apple,Orange,Mango;Burger,Sandwich,Hotdog;Pizza,Lasagna,Spaghetti;Sushi,Ramen,Dumplings;Cake,Donut,Ice Cream
+MINECRAFT MOBS:Creeper,Zombie,Skeleton;Cow,Pig,Sheep;Enderman,Endermite,Shulker;Blaze,Ghast,Wither Skeleton;Villager,Wandering Trader,Pillager
+SCHOOL SUBJECTS:Math,Physics,Statistics;English,Literature,Filipino;History,Geography,Economics;Biology,Chemistry,Earth Science;Art,Music,Physical Education
+BRAINROT CHARACTERS:Tralalero Tralala,Bombardiro Crocodilo,Bombombini Gusini;Tung Tung Tung Sahur,Brr Brr Patapim,Lirili Larila;Ballerina Cappuccina,Cappuccino Assassino,Chimpanzini Bananini
+FAST FOOD CHAINS:McDonald's,Burger King,Wendy's;KFC,Popeyes,Chick-fil-A;Pizza Hut,Domino's,Little Caesars;Starbucks,Dunkin',Tim Hortons;Jollibee,Mang Inasal,Chowking
+SUPERVILLAINS (DC + MCU MIXED):Joker,Green Goblin,Riddler;Thanos,Darkseid,Galactus;Lex Luthor,Kingpin,Norman Osborn;Loki,Sinestro,Mysterio;Venom,Carnage,Bane
