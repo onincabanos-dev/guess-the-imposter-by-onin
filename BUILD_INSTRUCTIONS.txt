@@ -1,0 +1,3 @@
+GitHub Actions builds the debug APK on pushes to main and manual workflow dispatch.
+Open Actions > Android Debug APK > latest successful run > Artifacts > app-debug.
+The project uses Gradle 8.9 installed by the workflow; gradlew and gradle-wrapper.jar are not required.
